@@ -38,7 +38,7 @@ namespace Valid_Address
             { "NEAR", @"^(([a-z\d]+(-[a-z\d]+)*)\.)*[a-z\d]+(-[a-z\d]+)*@([a-z\d]+(-[a-z\d]+)*\.)+[a-z]{2,}$" },
             { "BAND", @"^band1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{39}$" },
             { "ZIL", @"^zil1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{39}$" },
-            { "NANO", @"^nano_[13456789abcdefghijkmnopqrstuwxyz]{60}$" },
+            { "NANO", @"^(nano|xrb)_[13][13456789abcdefghijkmnopqrstuwxyz]{59}$" },
             { "Hedera Hashgraph", @"^0x[0-9a-fA-F]{40}$" },
             { "Bitcoin Cash", @"^(bitcoincash:)?(q|p)[a-zA-HJ-NP-Z0-9]{41}$" },
             { "Binance Smart Chain", @"^(0x[a-fA-F0-9]{40})|(bnb1[a-zA-HJ-NP-Z0-9]{38})|(bnb12[a-zA-HJ-NP-Z0-9]{36})|(bnb1p[a-zA-HJ-NP-Z0-9]{38})$" },
