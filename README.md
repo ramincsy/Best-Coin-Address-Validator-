@@ -95,7 +95,7 @@ Patterns live in [`Valid-Address/Valid-Address/Program.cs`](Valid-Address/Valid-
 | 27 | NEAR | NEAR |
 | 28 | BAND | BAND |
 | 29 | ZIL | ZIL |
-| 30 | NANO | NANO |
+| 30 | NANO | XNO (`nano_` or legacy `xrb_` prefix) |
 | 31 | Hedera Hashgraph | HBAR |
 | 32 | Bitcoin Cash | BCH |
 | 33 | Binance Smart Chain | BSC |
